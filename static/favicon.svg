@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="#FAFAF5"/>
+  <rect x="4" y="4" width="24" height="24" fill="none" stroke="#2B4BFF" stroke-width="1.5"/>
+  <path d="M10 12 L10 22 Q10 24 12 24 L14 24" fill="none" stroke="#2B4BFF" stroke-width="1.5"/>
+  <text x="16" y="20" font-family="monospace" font-size="10" font-weight="700" fill="#2B4BFF">JS</text>
+</svg>
